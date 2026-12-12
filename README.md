@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/okayygokul/SYNOD"><img src="assets/synod.svg" width="32%" alt="SYNOD (Earth-Noir): an AI council that argues before you decide. TypeScript, MCP, RAG, Gemini." /></a>
+  <img src="assets/synod.svg" width="32%" alt="SYNOD (Earth-Noir): an AI council that argues before you decide. TypeScript, MCP, RAG, Gemini." />
   <a href="https://github.com/okayygokul/KESTRAL"><img src="assets/kestrel.svg" width="32%" alt="KESTREL (Earth-Neo): a hand-built R-tree hunting asteroid hazards. C++17, CMake, Python, Canvas." /></a>
   <a href="https://github.com/okayygokul/F1-Data-Analysis"><img src="assets/paddock.svg" width="32%" alt="The Paddock (Earth-Punk): F1 analytics on DuckDB. Python, SQL, DuckDB, Streamlit." /></a>
 </p>
